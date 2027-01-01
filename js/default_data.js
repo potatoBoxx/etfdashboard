@@ -1,1 +1,1 @@
-window.__INITIAL_ETF_DATA__ = {"updatedAt": "2026-12-31 14:57:31", "totalCount": 0, "items": []};
+window.__INITIAL_ETF_DATA__ = {"updatedAt": "2027-01-01 15:26:53", "totalCount": 0, "items": []};
